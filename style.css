@@ -1,0 +1,144 @@
+    body {
+        background-color: #F3F0FF;
+        font-family: 'Inter', sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    #container {
+        box-sizing: border-box;
+        background-color: white;
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .head {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .head img {
+        width: 90px;
+        height: 90px;
+        object-fit: contain;
+    }
+
+    h1 {
+        font-weight: 700;
+    }
+
+    .b1 {
+        font-weight: 600;
+    }
+
+    nav {
+        padding: 10px;
+    }
+
+    button {
+        /* color: white; */
+        padding: 7px 12px 7px 12px;
+        border-radius: 7px;
+        /* background-color: #6366F1; */
+        border: none;
+    }
+
+    #add:hover,
+    #all:hover {
+        background-color: #4F46E5;
+    }
+
+    #pend:hover,
+    #done:hover {
+        background-color: #e0e0e0;
+    }
+
+    #clear:hover {
+        background-color: #fff0f0;
+    }
+
+    #all,
+    #pend,
+    #done {
+        border-radius: 12px;
+    }
+
+    #newtask {
+        border-radius: 5px;
+        box-sizing: border-box;
+        height: 40px;
+        border: 1px solid lightgray;
+        width: 70%;
+        padding: 2px 10px 2px 12px;
+        outline: none;
+    }
+
+    #newtask:focus {
+        outline: 2px solid #6366F1;
+    }
+
+    #add {
+        border: none;
+        transition: 0.3s;
+        color: white;
+        background-color: #6366F1;
+    }
+
+    #all {
+        color: white;
+        background-color: #6366F1;
+    }
+
+    #pend {
+        background-color: lightgray;
+        color: black;
+    }
+
+    #done {
+        background-color: lightgray;
+        color: black;
+    }
+
+    #tasklist {
+        padding-left: 0px;
+        list-style: none;
+    }
+
+    #tasklist li {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 12px;
+        border: 1px solid lightgray;
+        border-radius: 6px;
+        margin-bottom: 8px;
+    }
+
+    #bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 12px;
+        border-radius: 6px;
+    }
+
+    #clear {
+        border: 1px solid red;
+        background-color: white;
+        color: red;
+        font-weight: 700;
+        font-size: 85%;
+        padding: 8px 14px;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    #rem,
+    #comp {
+        color: gray;
+    }

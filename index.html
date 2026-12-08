@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>To-Do App</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <section id="container">
+        <section id="top">
+            <div class="head">
+                <h1>MY To-Do List</h1>
+                <img src="todo-logo.jfif" alt="To-Do mascot">
+            </div>
+            <p>Stay Productive. Get things done!</p>
+            <input id="newtask" type="text" placeholder="Enter a new task...">
+            <button id="add">+ Add Task</button>
+            <nav class="b1">
+                <button id="all">All</button>
+                <button id="pend">Pending</button>
+                <button id="done">Completed</button>
+            </nav>
+        </section>
+        <section id="tasks">
+            <ul id="tasklist">
+                <li><input type="checkbox">task1 </li>
+                <li><input type="checkbox">task2 </li>
+                <li><input type="checkbox">task3 </li>
+            </ul>
+        </section>
+        <section id="bottom">
+            <p id="rem">3 Tasks Remaining</p>
+            <p id="comp">0 Completed</p>
+            <button id="clear">Clear All Tasks</button>
+        </section>
+    </section>
+</body>
+
+</html>
